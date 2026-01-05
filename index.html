@@ -11,18 +11,19 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet" />
   </head>
-  <body class="font-inter">
+  <body class="font-inter bg-black ">
     <header
       class="px-20 py-10 font-inter space-x-10 flex justify-between w-full mx-auto items-center text-center lg:px-12 md:px-8 fixed top-0 left-0 z-50 bg-black ">
-      <!-- Logo --> 
-       
+      <!-- Logo -->
+
       <div
         class="w-full max-w-7xl px-10 lg:px-6 sm:px-6 flex lg:justify-start sm:justify-start">
         <img src="src/assets/images/cdn-white.svg"
           class="w-12 h-8 sm:w-20 sm:h-14 md:w-20 md:h-16 lg:w-20 lg:h-16" />
-      </div> 
-      
-      <div class="hidden text-white md:flex text-sm md:text-base lg:text-lg items-center justify-between space-x-6 ">
+      </div>
+
+      <div
+        class="hidden text-white md:flex text-sm md:text-base lg:text-lg items-center justify-between space-x-6 ">
         <!-- Nav Links -->
 
         <ul class="flex items-center space-x-12">
@@ -42,9 +43,10 @@
 
         <input type="checkbox" id="menuToggle" class="peer hidden">
         <!-- mobiel hamburger menu for to show links on mobile screen -->
-        <!-- md:hidden only t hide icon on md + screen size --> 
-         
-        <label for="menuToggle" class=" cursor-pointer flex items-center justify-center relative z-50">
+        <!-- md:hidden only t hide icon on md + screen size -->
+
+        <label for="menuToggle"
+          class=" cursor-pointer flex items-center justify-center relative z-50">
           <!-- peer-checked:hidden → hamburger icon disappears-->
           <!-- peer-checked:block → close icon appears -->
           <!-- peer-checked:flex → mobile menu appears -->
@@ -64,11 +66,10 @@
           <a href="#">Company</a> <a href="#">Learners</a> <a
             href="#">Recruiters</a> <a href="#">Pricing</a> <a href="#"
             class="text-black bg-white px-4 py-2 rounded hover:bg-gray-200 font-medium mx-auto">Login</a>
-        </nav> 
-      </div> 
+        </nav>
+      </div>
     </header>
 
-    
     <main class="bg-black mt-20 ">
       <section
         class="hero-section  min-h-screen  flex flex-col text-center  text-white pt-32">
@@ -443,7 +444,80 @@
         </div>
 
       </section>
-    </main>
+
+      <!-- footer -->
+      <!--line break -->
+
+      <div class="text-white bg-stone-900">
+        <div class="col-span-4 border-t border-white/30 mb-8 "></div>
+
+        <!-- links  -->
+        <div
+          class="grid grid-cols-4  gap-52 text-white font-bold  px-24 py-24">
+          <div class="col-span-1"><img class="w-50 h-40"
+              src="/src/assets/images/cdn-white.svg"></div>
+          <div class="col-span-1">
+            <h3 class="font-bold text-lg mb-4">About</h3>
+            <ul class="space-y-3">
+              <li><a href="#"
+                  class="font-light text-sm">Company</a></li>
+              <li><a href="#"
+                  class="font-light text-sm ">Location</a></li>
+              <li><a href="#"
+                  class="font-light text-sm ">Contact
+                  feedback</a></li>
+              <li><a href="#"
+                  class="font-light text-sm">People</a></li>
+            </ul>
+          </div>
+
+           <div class="col-span-1">
+            <h3 class="font-bold text-lg mb-4">About</h3>
+            <ul class="space-y-3">
+              <li><a href="#"
+                  class="font-light text-sm">Company</a></li>
+              <li><a href="#"
+                  class="font-light text-sm ">Location</a></li>
+              <li><a href="#"
+                  class="font-light text-sm ">Contact
+                  feedback</a></li>
+              <li><a href="#"
+                  class="font-light text-sm">People</a></li>
+            </ul>
+          </div>
+
+           <div class="col-span-1">
+            <h3 class="font-bold text-lg mb-4">About</h3>
+            <ul class="space-y-3">
+              <li><a href="#"
+                  class="font-light text-sm">Company</a></li>
+              <li><a href="#"
+                  class="font-light text-sm ">Location</a></li>
+              <li><a href="#"
+                  class="font-light text-sm ">Contact
+                  feedback</a></li>
+              <li><a href="#"
+                  class="font-light text-sm">People</a></li>
+            </ul>
+          </div>
+
+          
+         
+
+        </div>
+
+        <!--line break -->
+        <div class="col-span-4 border-t  border-white/30 mb-8 "></div>
+
+        <!-- social icons list -->
+
+        <div><p class="font-light px-24 mb-24">© 2026 Copyright <span
+              class="text-amber-400">CyberDude Networks Pvt. Ltd. All Rights
+              Reserved.</span> </p></div>
+
+      </div>
+
+    </div>
 
     <script type="module" src="/src/main.js"></script>
   </body>
